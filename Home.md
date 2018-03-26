@@ -1,1 +1,1 @@
-Welcome to the sammasonmusic wiki!
+For contributing to the source see [page development](/BobbyMBailey/sammasonmusic/wiki/development)
