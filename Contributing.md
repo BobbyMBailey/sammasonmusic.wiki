@@ -21,7 +21,14 @@ CSS Linting is https://github.com/stylelint/stylelint-config-standard
 ## Testing
 While `yarn test` runs linting and unit tests, you can run just unit tests by `yarn test:unit`. The Integration Tests (aka e2e) are executed via `yarn e2e` _(more details coming soon...)_
 
-### PreLaunch Testing Articles and Solutions for the Team
+# PreLaunch Articles and Solutions for the GSS Team
+## Testing
 * https://github.com/vuejs/vue-test-utils-mocha-webpack-example
 * [VueMaterial's approach](https://github.com/vuematerial/vue-material/blob/dev/src/components/MdTooltip/MdTooltip.test.js) Personally I prefer putting the tests with the elements we want to test.
 * [Vue Component LifeCycle Testing](https://eddyerburgh.gitbooks.io/avoriaz/content/)
+
+## Build
+Fixing [Loader Configurations](https://github.com/nuxt/nuxt.js/issues/387#issuecomment-327229427). The solution currently in place is taken from [here](https://github.com/nuxt/nuxt.js/issues/772). This allows us access to using node_modules in our SCSS blocks
+
+## SCSS organization of Colors and Typography 
+Coding Style idea https://github.com/thisguyscode/nuxt-styleguide/blob/master/assets/styles/values/values.typography.scss
